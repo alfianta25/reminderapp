@@ -10,12 +10,6 @@ A modern Flutter reminder app built with clean architecture, BLoC state manageme
 - Local notifications with catchy motivational phrases
 - Automatic notification scheduling
 
-### 📍 Location-Based Reminders
-- Set reminders for specific locations
-- GPS-based location detection
-- Automatic triggering when entering location radius (100m)
-- Current location capture with one tap
-
 ### 💾 Persistent Storage
 - Local database using Hive for offline storage
 - Fast and efficient data persistence
@@ -25,7 +19,6 @@ A modern Flutter reminder app built with clean architecture, BLoC state manageme
 - Material Design 3 with Google Fonts (Poppins)
 - Gradient cards with smooth animations
 - Intuitive and user-friendly interface
-- Catchy motivational phrases
 - Clean and minimal design
 
 ## 🏗️ Architecture
@@ -157,17 +150,6 @@ class Reminder {
 
 ## 🎯 Key Features Implementation
 
-### Motivational Phrases
-```dart
-static const List<String> motivationalPhrases = [
-  "Time to shine! ✨",
-  "You've got this! 💪",
-  "Ready to conquer? 🚀",
-  "Let's make it happen! 🎯",
-  "Your moment awaits! ⭐",
-];
-```
-
 ### Location Monitoring
 - Continuous GPS monitoring when location reminders exist
 - 100-meter radius detection
@@ -178,27 +160,3 @@ static const List<String> motivationalPhrases = [
 - Scheduled notifications for time-based reminders
 - Instant notifications for location-based reminders
 - Custom notification channels
-- Rich notification content with emojis
-
-## 🔮 Future Enhancements
-
-- [ ] Recurring reminders (daily, weekly, monthly)
-- [ ] Reminder categories and tags
-- [ ] Voice notes for reminders
-- [ ] Reminder sharing between devices
-- [ ] Weather-based reminders
-- [ ] Integration with calendar apps
-- [ ] Dark mode theme
-- [ ] Backup and restore functionality
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📞 Support
-
-For support, please open an issue in the GitHub repository.
